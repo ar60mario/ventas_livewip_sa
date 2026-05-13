@@ -1,0 +1,9 @@
+build
+dist
+lib
+nbproject
+build.xml
+jacob-1.18-x64.dll
+jacob-1.18-x86.dll
+jacob.dll
+manifest.mf
